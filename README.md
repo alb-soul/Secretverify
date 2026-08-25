@@ -2,11 +2,11 @@
 
 **Interactive Secret / Token Validator**. Jalankan sekali, pilih layanan, tempel API key/token, dan script akan mengecek validitasnya secara langsung ke endpoint resmi (atau validasi format jika butuh konteks tambahan).
 
-Mendukung **159 layanan** — AWS, Google, GitHub, GitLab, Stripe, Telegram, Twilio, Discord, Slack, Azure Storage, MongoDB URI, dan lainnya — dengan menu interaktif, pencarian layanan (`/kata`), laporan valid/invalid, dan auto-jump.
+Mendukung **190 layanan** — AWS, Google, GitHub, GitLab, Stripe, Telegram, Twilio, Discord, Slack, Azure Storage, MongoDB URI, Tavily, Firecrawl, Adyen, dan lainnya — dengan menu interaktif, pencarian layanan (`/kata`), laporan valid/invalid, dan auto-jump.
 
 ## Fitur
 
-- ✅ **159 layanan** dalam satu tool
+- ✅ **190 layanan** dalam satu tool
 - 🔎 **Pencarian** ketik `/stripe`, `/github`, `/aws`, `/mongo`, dst. untuk langsung menemukan nomor layanan
 - 🚀 **Auto-jump** setelah pencarian: langsung tanya "Langsung cek #17?"
 - 🧪 **Verifikasi nyata** — cek HTTP ke endpoint resmi dengan key/token Anda
@@ -85,7 +85,7 @@ secretverify 17             # langsung validasi Stripe (one-shot)
 
 | Input | Aksi |
 |-------|------|
-| `1-157` | Pilih layanan |
+| `1-190` | Pilih layanan |
 | `/kata` | Cari layanan (mis. `/stripe`, `/aws`) |
 | `C` | Bersihkan layar |
 | `S` | Simpan log sesi ke file |
