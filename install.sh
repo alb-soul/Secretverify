@@ -9,7 +9,7 @@
 set -euo pipefail
 
 INSTALLER_VERSION="1.1.0"
-SV_EXPECT_MIN_LINES=3400     # sanity: script utuh (190 validator ~3.6k baris)
+SV_EXPECT_MIN_LINES=3400     # sanity: script utuh (validator ~4.1k baris)
 
 REPO="alb-soul/Secretverify"
 BRANCH="${SV_BRANCH:-main}"
@@ -68,8 +68,8 @@ install -m 755 "$tmp" "$DEST/secretverify"
 
 # ── 5. Verifikasi pasca-install (non-interaktif: nomor di luar rentang)
 ver_out="$(bash "$DEST/secretverify" 99999 2>&1 || true)"
-if [[ "$ver_out" == *"1-190"* ]]; then
-    ok "Verifikasi OK — 190 layanan siap."
+if [[ "$ver_out" == *"rentang 1-"* ]]; then
+    ok "Verifikasi OK — script utuh (rentang menu terbaca)."
 else
     warn "Verifikasi otomatis tidak konklusif. Coba manual: secretverify lalu ketik /cari"
 fi
