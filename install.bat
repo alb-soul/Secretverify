@@ -9,7 +9,8 @@ setlocal EnableDelayedExpansion
 set "INSTALLER_VERSION=1.1.0"
 set "REPO=alb-soul/Secretverify"
 set "BRANCH=main"
-set "URL=https://raw.githubusercontent.com/%REPO%/%BRANCH%/secretverify"
+rem Cache-buster: CDN raw.github max-age=300 -> query acak memaksa fetch baru.
+set "URL=https://raw.githubusercontent.com/%REPO%/%BRANCH%/secretverify?nocache=%RANDOM%%RANDOM%"
 set "DEST=%USERPROFILE%\secretverify"
 
 echo [i] secretverify installer v%INSTALLER_VERSION%

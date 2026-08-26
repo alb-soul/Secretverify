@@ -13,7 +13,9 @@ SV_EXPECT_MIN_LINES=3400     # sanity: script utuh (190 validator ~3.6k baris)
 
 REPO="alb-soul/Secretverify"
 BRANCH="${SV_BRANCH:-main}"
-URL="https://raw.githubusercontent.com/${REPO}/${BRANCH}/secretverify"
+# Cache-buster: CDN raw.github max-age=300 -> query unik memaksa fetch baru.
+RAW_URL="https://raw.githubusercontent.com/${REPO}/${BRANCH}/secretverify?nocache=$(date +%s)"
+API_URL="https://api.github.com/repos/${REPO}/contents/secretverify?ref=${BRANCH}&nocache=$(date +%s)"
 
 info() { printf '\033[1;36m[i]\033[0m %s\n' "$*"; }
 ok()   { printf '\033[1;32m[✓]\033[0m %s\n' "$*"; }
@@ -39,10 +41,21 @@ fi
 mkdir -p "$DEST"
 
 # ── 2. Download
-info "Downloading secretverify dari ${URL}"
+info "Downloading secretverify"
+info "  sumber : ${RAW_URL%%\?*} (CDN-bypassed)"
 tmp="$(mktemp)"
-trap 'rm -f "$tmp"' EXIT
-curl -fsSL "$URL" -o "$tmp" || fail "Gagal download. Cek koneksi internet / URL."
+tmp_api="$(mktemp)"
+trap 'rm -f "$tmp" "$tmp_api"' EXIT
+
+fetch_ok=0
+if curl -fsSL "$RAW_URL" -o "$tmp"; then
+    bash -n "$tmp" 2>/dev/null && fetch_ok=1
+fi
+if (( ! fetch_ok )); then
+    warn "raw.githubusercontent gagal/stale — fallback ke api.github.com"
+    curl -fsSL -H "Accept: application/vnd.github.raw" "$API_URL" -o "$tmp_api"         || fail "Gagal download dari dua sumber. Cek koneksi internet."
+    mv "$tmp_api" "$tmp"
+fi
 
 # ── 3. Validasi sebelum pasang
 [[ -s "$tmp" ]] || fail "File hasil download kosong."

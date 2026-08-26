@@ -35,7 +35,8 @@ atau manual — salin script ke folder yang ada di `PATH`:
 
 ```bash
 # 1. download script
-curl -fsSL https://raw.githubusercontent.com/alb-soul/Secretverify/main/secretverify -o secretverify
+# ?nocache=... : bypass CDN raw.github (max-age=300)
+curl -fsSL "https://raw.githubusercontent.com/alb-soul/Secretverify/main/secretverify?nocache=$(date +%s)" -o secretverify
 
 # 2. beri izin eksekusi
 chmod +x secretverify
