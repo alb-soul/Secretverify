@@ -172,6 +172,9 @@ Ringkasan saat ini: **194 ADA live + 45 ADA (format) + 189 manual + 55 tidak per
 Pola CRITICAL/HIGH yang belum punya validator live sudah dipetakan ke manual dengan alasan
 (pasangan Access Key/Secret, tenant/endpoint, webhook yang tidak boleh ditrigger, dsb.).
 
+Lihat juga [`AUDIT.md`](AUDIT.md) untuk temuan audit, status perbaikan, dan perbandingan
+dengan salinan lama `secretverify.sh` v1.0.0.
+
 ## Catatan Keamanan
 
 - Tool ini hanya **verifikasi read-only** — tidak menulis, tidak mengirim pesan/email,

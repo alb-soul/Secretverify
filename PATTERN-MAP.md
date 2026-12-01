@@ -18,7 +18,7 @@ Dibuat otomatis dari `patterns.go`, `patterns_extra.go`, `patterns_2026b.go` (48
 | 6 | Adyen API Key (AQE…) | Critical | ADA | Adyen (GET https://management-live.adyen.com/v3/companies) |
 | 7 | Algolia Admin API Key (context) | Critical | TIDAK ADA (manual) | Algolia — butuh Application ID pasangan |
 | 8 | Anthropic API Key | Critical | ADA | Anthropic (GET https://api.anthropic.com/v1/models) |
-| 9 | Anthropic Admin Key (sk-ant-admin01-) | Critical | ADA | Anthropic Admin (GET https://api.anthropic.com/v1/organizations) |
+| 9 | Anthropic Admin Key (sk-ant-admin01-) | Critical | ADA | Anthropic Admin (GET https://api.anthropic.com/v1/organizations/users) |
 | 10 | Anthropic OAuth Token (sk-ant-oat01-/ort01-) | Critical | ADA | Anthropic OAuth (GET https://api.anthropic.com/v1/models) |
 | 11 | Auth0 Client Secret | Critical | TIDAK ADA (manual) | Context (manual) — butuh domain/endpoint + pasangan (project id, instance URL, subscribe key) |
 | 12 | Azure AD Client Secret (Q~) | Critical | ADA (format) | Azure AD |
