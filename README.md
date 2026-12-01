@@ -173,7 +173,7 @@ Pola CRITICAL/HIGH yang belum punya validator live sudah dipetakan ke manual den
 (pasangan Access Key/Secret, tenant/endpoint, webhook yang tidak boleh ditrigger, dsb.).
 
 Lihat juga [`AUDIT.md`](AUDIT.md) untuk temuan audit, status perbaikan, dan perbandingan
-dengan salinan lama `secretverify.sh` v1.0.0.
+historis dengan salinan lama `secretverify.sh` v1.0.0 (sudah dihapus).
 
 ## Catatan Keamanan
 

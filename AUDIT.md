@@ -63,7 +63,9 @@ Hasil akhir: **v2.0.0** (5454 baris), 25/25 test mock lulus, `bash -n` + `shellc
 
 ## 2. Perbandingan salinan lama `secretverify.sh` (v1.0.0) vs repo
 
-Salinan lama **tidak dihapus**: `/home/alb-soul/Hunting/TOOLS/ALL-LATEST-TOOLS/secretverify.sh`.
+Salinan lama sudah **dihapus** pada 2026-12-01 atas permintaan pemilik repo, setelah
+dibandingkan dan dipastikan tidak ada script lain yang memanggilnya (hanya referensi
+dokumentasi di AUDIT/README). Tabel di bawah disimpan sebagai catatan historis.
 
 | Metrik | Lama v1.0.0 | Repo v1.2.2 (sebelum audit) | Repo v2.0.0 |
 |---|---|---|---|
