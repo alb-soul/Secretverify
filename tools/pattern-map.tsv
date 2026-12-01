@@ -1,0 +1,483 @@
+1Password Service Account Token (ops_)	Critical	TIDAK ADA (manual)	1Password — butuh Connect host
+AWS Access Key ID	Critical	TIDAK ADA (manual)	AWS — butuh Access Key ID + Secret (pasangan)
+AWS STS / Assumed Role Token	Critical	TIDAK ADA (manual)	AWS — butuh Access Key ID + Secret (pasangan)
+AWS Secret Access Key	Critical	TIDAK ADA (manual)	AWS — butuh Access Key ID + Secret (pasangan)
+AWS Secret Access Key (secretAccessKey)	Critical	TIDAK ADA (manual)	AWS — butuh Access Key ID + Secret (pasangan)
+Adyen API Key (AQE…)	Critical	ADA	Adyen (GET https://management-live.adyen.com/v3/companies)
+Algolia Admin API Key (context)	Critical	TIDAK ADA (manual)	Algolia — butuh Application ID pasangan
+Anthropic API Key	Critical	ADA	Anthropic (GET https://api.anthropic.com/v1/models)
+Anthropic Admin Key (sk-ant-admin01-)	Critical	ADA	Anthropic Admin (GET https://api.anthropic.com/v1/organizations)
+Anthropic OAuth Token (sk-ant-oat01-/ort01-)	Critical	ADA	Anthropic OAuth (GET https://api.anthropic.com/v1/models)
+Auth0 Client Secret	Critical	TIDAK ADA (manual)	Context (manual) — butuh domain/endpoint + pasangan (project id, instance URL, subscribe key)
+Azure AD Client Secret (Q~)	Critical	ADA (format)	Azure AD
+Azure Client Secret	Critical	TIDAK ADA (manual)	Azure — butuh tenant/account/endpoint; webhook jangan ditrigger
+Azure Connection String	Critical	TIDAK ADA (manual)	Azure — butuh tenant/account/endpoint; webhook jangan ditrigger
+Azure Cosmos DB Connection String	Critical	TIDAK ADA (manual)	Azure — butuh tenant/account/endpoint; webhook jangan ditrigger
+Azure DevOps PAT (context)	Critical	TIDAK ADA (manual)	Azure — butuh tenant/account/endpoint; webhook jangan ditrigger
+Azure OpenAI Key (context)	Critical	TIDAK ADA (manual)	Azure — butuh tenant/account/endpoint; webhook jangan ditrigger
+Azure Service Bus / Event Hub Connection String	Critical	TIDAK ADA (manual)	Azure — butuh tenant/account/endpoint; webhook jangan ditrigger
+Azure Storage Account Key	Critical	TIDAK ADA (manual)	Azure — butuh tenant/account/endpoint; webhook jangan ditrigger
+Checkout.com Secret Key (sk_sbox_/sk_live_)	Critical	ADA	Checkout.com (GET https://api.checkout.com/events)
+Clerk Secret Key (sk_live_)	Critical	ADA	Clerk (GET https://api.clerk.com/v1/users)
+ClickHouse / Trino URI with credentials	Critical	TIDAK ADA (manual)	Database/Broker URI — koneksi ke host target = manual (tidak dilakukan batch)
+Cloudflare API Token	Critical	ADA	Cloudflare (GET https://api.cloudflare.com/client/v4/user/tokens/verify)
+Cloudflare API Token (cfut_/cfat_/cfk_)	Critical	ADA	Cloudflare (GET https://api.cloudflare.com/client/v4/user/tokens/verify)
+Cloudflare Global API Key	Critical	TIDAK ADA (manual)	Cloudflare — butuh email akun Cloudflare
+Culqi Secret Key (context)	Critical	TIDAK ADA (manual)	Payment (context) — butuh merchant/endpoint/pasangan
+DOKU Secret Key (context)	Critical	TIDAK ADA (manual)	Payment (context) — butuh merchant/endpoint/pasangan
+DSA Private Key	Critical	ADA (format)	Private Key
+Databricks Personal Access Token (dapi)	Critical	TIDAK ADA (manual)	Databricks — butuh workspace URL
+DigitalOcean OAuth Token	Critical	ADA	DigitalOcean (GET https://api.digitalocean.com/v2/account)
+DigitalOcean Personal Access Token	Critical	ADA	DigitalOcean (GET https://api.digitalocean.com/v2/account)
+Directory URI with credentials (LDAP/LDAPS/IMAP)	Critical	TIDAK ADA (manual)	Database/Broker URI — koneksi ke host target = manual (tidak dilakukan batch)
+Discord Bot Token	Critical	ADA	Discord (GET https://discord.com/api/v10/users/@me)
+EC Private Key	Critical	ADA (format)	Private Key
+Encrypted Private Key	Critical	ADA (format)	Private Key
+Facebook App Secret	Critical	TIDAK ADA (manual)	Facebook — butuh app id
+Flutterwave Secret Key (FLWSECK...)	Critical	ADA	Flutterwave (GET https://api.flutterwave.com/v3/subaccounts)
+Fly.io Token (fm2_)	Critical	ADA	Fly.io (GET https://api.machines.dev/v1/apps)
+GitHub Client Secret	Critical	TIDAK ADA (manual)	GitHub — refresh token butuh client id/secret; client secret butuh app
+GitHub Fine-grained PAT	Critical	ADA	GitHub (GET https://api.github.com/user)
+GitHub OAuth Access Token (gho_)	Critical	ADA	GitHub (GET https://api.github.com/user)
+GitHub Personal Access Token (ghp_)	Critical	ADA	GitHub (GET https://api.github.com/user)
+GitLab Personal Access Token	Critical	ADA	GitLab (GET https://gitlab.com/api/v4/user)
+Google Cloud Private Key ID	Critical	TIDAK PERLU	publik/identifier/generik
+Google Cloud Service Account JSON (with private key)	Critical	ADA (format)	GCP SA JSON
+Google OAuth Access Token	Critical	ADA	Google OAuth (GET https://www.googleapis.com/oauth2/v3/tokeninfo)
+Google OAuth Client Secret (GOCSPX-)	Critical	TIDAK ADA (manual)	Google OAuth — butuh Client ID pasangan
+Heroku API Key v2 (HRKU-)	Critical	ADA	Heroku (GET https://api.heroku.com/account)
+JDBC URL with password	Critical	TIDAK ADA (manual)	Database/Broker URI — koneksi ke host target = manual (tidak dilakukan batch)
+JFrog Access Token (AKCp)	Critical	TIDAK ADA (manual)	JFrog — butuh base URL
+Kubernetes kubeconfig client-key-data (base64 key)	Critical	TIDAK PERLU	publik/identifier/generik
+MSSQL / SQL Server connection string	Critical	TIDAK ADA (manual)	Database/Broker URI — koneksi ke host target = manual (tidak dilakukan batch)
+Mapbox Secret Token	Critical	ADA	Mapbox (GET https://api.mapbox.com/geocoding/v5/mapbox.places/test.json)
+Midtrans Server Key	Critical	TIDAK ADA (manual)	Payment (context) — butuh merchant/endpoint/pasangan
+MinIO Secret Key	Critical	TIDAK ADA (manual)	Context (manual) — butuh domain/endpoint + pasangan (project id, instance URL, subscribe key)
+Mollie API Key (live_/test_, context)	Critical	ADA	Mollie (GET https://api.mollie.com/v2/organizations/me)
+MongoDB URI	Critical	TIDAK ADA (manual)	Database/Broker URI — koneksi ke host target = manual (tidak dilakukan batch)
+MySQL URI	Critical	TIDAK ADA (manual)	Database/Broker URI — koneksi ke host target = manual (tidak dilakukan batch)
+Nicepay / Faspay Credentials (context)	Critical	TIDAK ADA (manual)	Payment (context) — butuh merchant/endpoint/pasangan
+Okta API Token	Critical	TIDAK ADA (manual)	Okta — butuh domain Okta
+Omise Secret Key	Critical	ADA	Omise (GET https://api.omise.co/account)
+OpenAI API Key (legacy)	Critical	ADA	OpenAI (GET https://api.openai.com/v1/models)
+OpenAI API Key (project)	Critical	ADA	OpenAI (GET https://api.openai.com/v1/models)
+OpenAI Admin Key (sk-admin-)	Critical	ADA	OpenAI Admin (GET https://api.openai.com/v1/organization/projects)
+OpenAI Service Account Key	Critical	ADA	OpenAI (GET https://api.openai.com/v1/models)
+OpenSSH Private Key	Critical	ADA (format)	Private Key
+PGP Private Key Block	Critical	ADA (format)	Private Key
+PKCS8 Private Key	Critical	ADA (format)	Private Key
+Pagar.me Secret Key (context)	Critical	ADA	Pagar.me (GET https://api.pagar.me/core/v5/customers)
+PayMongo Secret Key (context)	Critical	TIDAK ADA (manual)	Payment (context) — butuh merchant/endpoint/pasangan
+PayPal / Braintree Access Token	Critical	ADA	PayPal (GET https://api-m.paypal.com/v1/identity/oauth2/userinfo)
+PlanetScale DB Password (pscale_pw_)	Critical	TIDAK ADA (manual)	PlanetScale — butuh org/token id atau host DB
+PlanetScale Service Token (pscale_tkn_)	Critical	TIDAK ADA (manual)	PlanetScale — butuh org/token id atau host DB
+PostgreSQL URI	Critical	TIDAK ADA (manual)	Database/Broker URI — koneksi ke host target = manual (tidak dilakukan batch)
+PuTTY Private Key (PPK)	Critical	ADA (format)	Private Key
+PubNub Secret Key	Critical	TIDAK ADA (manual)	Context (manual) — butuh domain/endpoint + pasangan (project id, instance URL, subscribe key)
+PubNub Secret Key (sec-c-)	Critical	TIDAK ADA (manual)	Context (manual) — butuh domain/endpoint + pasangan (project id, instance URL, subscribe key)
+Pulumi Access Token (pul-)	Critical	ADA	Pulumi (GET https://api.pulumi.com/api/user)
+RSA Private Key	Critical	ADA (format)	Private Key
+Razorpay Live Key	Critical	TIDAK ADA (manual)	Razorpay — key id butuh key secret pasangan
+Redis URI with password	Critical	TIDAK ADA (manual)	Database/Broker URI — koneksi ke host target = manual (tidak dilakukan batch)
+SMTP / SMTPS URI	Critical	TIDAK ADA (manual)	Database/Broker URI — koneksi ke host target = manual (tidak dilakukan batch)
+Salesforce Access Token	Critical	TIDAK ADA (manual)	Context (manual) — butuh domain/endpoint + pasangan (project id, instance URL, subscribe key)
+Shopify Admin API Access Token	Critical	TIDAK ADA (manual)	Shopify — butuh store domain / signature
+Slack App-level Token (xapp-)	Critical	TIDAK ADA (manual)	Slack — webhook jangan ditrigger; xapp butuh method khusus
+Slack Bot Token (xoxb-)	Critical	ADA	Slack (POST https://slack.com/api/auth.test)
+Slack User Token (xoxp-)	Critical	ADA	Slack (POST https://slack.com/api/auth.test)
+Square Access Token	Critical	ADA	Square (GET https://connect.squareup.com/v2/locations)
+Stripe Live Secret Key	Critical	ADA	Stripe (GET https://api.stripe.com/v1/account)
+Stytch Live Secret (secret-live-)	Critical	TIDAK ADA (manual)	Context (manual) — butuh domain/endpoint + pasangan (project id, instance URL, subscribe key)
+Supabase Secret Key (sb_secret_)	Critical	ADA	Supabase (GET https://supabase.invalid/rest/v1/)
+Supabase Service Role Key	Critical	ADA	Supabase (GET https://supabase.invalid/rest/v1/)
+Terraform Cloud / HCP Token (atlasv1)	Critical	ADA	HCP Terraform (GET https://app.terraform.io/api/v2/account/details)
+Toss Payments Secret Key	Critical	ADA	Toss Payments (GET https://api.tosspayments.com/v1/payments)
+Twilio Auth Token	Critical	TIDAK ADA (manual)	Twilio — butuh Account SID pasangan
+Vault Service Token (hvs.)	Critical	TIDAK ADA (manual)	Vault — butuh VAULT_ADDR
+Wompi Private Key	Critical	TIDAK ADA (manual)	Payment (context) — butuh merchant/endpoint/pasangan
+Xendit Secret API Key	Critical	ADA	Xendit (GET https://api.xendit.co/balance)
+age Secret Key (AGE-SECRET-KEY-1)	Critical	ADA (format)	age
+.netrc credentials (machine login password)	High	TIDAK ADA (manual)	Generic credentials — butuh target/login endpoint — generik
+AWS Cognito Identity Pool ID (context)	High	TIDAK PERLU	publik/identifier/generik
+AWS Session Token (IQoJ)	High	TIDAK ADA (manual)	AWS — butuh Access Key ID + Secret (pasangan)
+Ably / LiveKit API Secret (context)	High	TIDAK ADA (manual)	Realtime/Voice — butuh app id/endpoint
+Agora App Certificate (context)	High	TIDAK ADA (manual)	Realtime/Voice — butuh app id/endpoint
+Airtable Personal Access Token	High	ADA	Airtable (GET https://api.airtable.com/v0/meta/whoami)
+Algolia API Key	High	TIDAK ADA (manual)	Algolia — butuh Application ID pasangan
+Alibaba Cloud AccessKey ID (LTAI)	High	TIDAK ADA (manual)	Cloud (manual) — butuh secret/pasangan atau signature
+Amazon MWS Auth Token	High	TIDAK ADA (manual)	Cloud (manual) — butuh secret/pasangan atau signature
+Amplitude Secret Key (Export/REST, context)	High	TIDAK ADA (manual)	Analytics — butuh api key/project pasangan
+Ansible Vault Encrypted Blob	High	ADA (format)	Ansible Vault
+Asana PAT (context)	High	ADA	Asana (GET https://app.asana.com/api/1.0/users/me)
+Asana Personal Access Token	High	ADA	Asana (GET https://app.asana.com/api/1.0/users/me)
+AssemblyAI API Key (context)	High	ADA	AssemblyAI (GET https://api.assemblyai.com/v2/transcript)
+Atlassian API Token (ATATT3)	High	TIDAK ADA (manual)	Atlassian — butuh site + email
+Atlassian Scoped Access Token (ATCTT3)	High	TIDAK ADA (manual)	Atlassian — butuh site + email
+Authorization: Basic header	High	TIDAK ADA (manual)	Generic credentials — butuh target/login endpoint — generik
+Azure Logic App / Power Automate Webhook (sig)	High	TIDAK ADA (manual)	Azure — butuh tenant/account/endpoint; webhook jangan ditrigger
+Azure SAS Token	High	TIDAK ADA (manual)	Azure — butuh tenant/account/endpoint; webhook jangan ditrigger
+Backblaze B2 Application Key (context)	High	TIDAK ADA (manual)	Backblaze — butuh key ID pasangan
+Basic Auth Token in code	High	TIDAK ADA (manual)	Generic credentials — butuh target/login endpoint — generik
+BigCommerce / Magento / Wix API Credentials (context)	High	TIDAK ADA (manual)	Context (manual) — butuh endpoint/instance/merchant/pasangan
+Binance API Key (context)	High	TIDAK ADA (manual)	Crypto Exchange — butuh secret + signature
+Bitbucket App Password (ATBB)	High	TIDAK ADA (manual)	Bitbucket — butuh username
+Block comment credentials (user:pass)	High	TIDAK ADA (manual)	Generic credentials — butuh target/login endpoint — generik
+Brevo API Key (xkeysib-)	High	ADA	Brevo (GET https://api.brevo.com/v3/account)
+Brevo SMTP Key (xsmtpsib-)	High	TIDAK ADA (manual)	Email API — butuh pasangan/konteks
+Buildkite API Token	High	ADA	Buildkite (GET https://api.buildkite.com/v2/user)
+Buildkite User Access Token (bkua_)	High	ADA	Buildkite (GET https://api.buildkite.com/v2/user)
+BunnyCDN / Bunny Storage API Key (context)	High	ADA	BunnyCDN (GET https://api.bunny.net/user)
+Cal.com API Key (cal_live/cal_test)	High	ADA	Cal.com (GET https://api.cal.com/v1/me)
+Canva / Miro / Box / Vimeo Client Secret (context)	High	TIDAK ADA (manual)	Context (manual) — butuh endpoint/instance/merchant/pasangan
+Cerebras API Key (csk-)	High	ADA	Cerebras (GET https://api.cerebras.ai/v1/models)
+CircleCI Personal API Token	High	ADA	CircleCI (GET https://circleci.com/api/v2/me)
+CircleCI Personal API Token (CCIPAT_)	High	ADA	CircleCI (GET https://circleci.com/api/v2/me)
+ClickUp Personal Token (pk_<id>_)	High	ADA	ClickUp (GET https://api.clickup.com/api/v2/user)
+Cloudflare Turnstile Secret Key (0x4AAAA, long)	High	TIDAK ADA (manual)	Context (manual) — butuh endpoint/instance/merchant/pasangan
+Cloudinary URL	High	TIDAK ADA (manual)	Database/Broker URI — koneksi ke host target = manual (tidak dilakukan batch)
+Coinbase API Key (context)	High	ADA	Coinbase (GET https://api.coinbase.com/v2/user)
+Contentful Access Token	High	ADA	Contentful (GET https://api.contentful.com/spaces)
+Contentful Personal Access Token (CFPAT-)	High	ADA	Contentful (GET https://api.contentful.com/spaces)
+DataDog API Key	High	ADA	DataDog (GET https://api.datadoghq.com/api/v1/validate)
+DataDog Application Key (context)	High	TIDAK ADA (manual)	DataDog — butuh API key pasangan
+DeepL API Key (context)	High	ADA	DeepL (GET https://api.deepl.com/v2/usage)
+DeepL API Key (free :fx)	High	ADA	DeepL (GET https://api.deepl.com/v2/usage)
+Deepgram API Key (context)	High	ADA	Deepgram (GET https://api.deepgram.com/v1/projects)
+DeviantArt Client Secret	High	TIDAK ADA (manual)	Context (manual) — butuh endpoint/instance/merchant/pasangan
+DigitalOcean Functions Token (dof_v1_)	High	ADA	DigitalOcean (GET https://api.digitalocean.com/v2/account)
+DigitalOcean Refresh Token	High	TIDAK ADA (manual)	DigitalOcean — butuh client id/secret atau secret key pasangan
+DigitalOcean Spaces Access Key (DO00)	High	TIDAK ADA (manual)	DigitalOcean — butuh client id/secret atau secret key pasangan
+Discord Client Secret	High	TIDAK ADA (manual)	Discord — butuh client id
+Discord Webhook URL	High	ADA	Discord Webhook (GET {KEY})
+Docker Hub Organization Access Token (dckr_oat_)	High	TIDAK ADA (manual)	Docker — butuh username/registry
+Docker Hub Personal Access Token (dckr_pat_)	High	TIDAK ADA (manual)	Docker — butuh username/registry
+Docker config.json auth (base64)	High	TIDAK ADA (manual)	Docker — butuh username/registry
+Doppler Token (dp.xx.)	High	ADA	Doppler (GET https://api.doppler.com/v3/me)
+Dropbox App Key/Secret (context)	High	TIDAK ADA (manual)	OAuth (manual) — butuh client id/secret atau app context
+Dropbox Long-lived Token	High	ADA	Dropbox (POST https://api.dropboxapi.com/2/users/get_current_account)
+Dropbox Short-Lived Access Token (sl.)	High	ADA	Dropbox (POST https://api.dropboxapi.com/2/users/get_current_account)
+Dynatrace Token	High	TIDAK ADA (manual)	Observability — butuh environment/base URL
+Elastic Cloud API Key (context)	High	TIDAK ADA (manual)	Context (manual) — butuh endpoint/instance/merchant/pasangan
+ElevenLabs API Key (context)	High	ADA	ElevenLabs (GET https://api.elevenlabs.io/v1/user)
+Encryption Key in code	High	TIDAK PERLU	publik/identifier/generik
+Facebook / Meta Access Token	High	ADA	Meta Graph (GET https://graph.facebook.com/v22.0/me)
+Fal.ai API Key (key_id:sk_live_...)	High	ADA (format)	Fal.ai
+Fastly API Token (context)	High	ADA	Fastly (GET https://api.fastly.com/current_user)
+Figma Access Token (figd_/figu_/figr_)	High	ADA	Figma (GET https://api.figma.com/v1/me)
+Firebase Cloud Messaging (FCM) Server Key	High	ADA (format)	FCM
+Fireworks AI Key (fw_)	High	ADA	Fireworks (GET https://api.fireworks.ai/inference/v1/models)
+Fly.io Legacy Token (fo1_)	High	ADA	Fly.io (GET https://api.machines.dev/v1/apps)
+Freeform credentials near keyword (user:pass)	High	TIDAK ADA (manual)	Generic credentials — butuh target/login endpoint — generik
+FreshDesk API Key	High	TIDAK ADA (manual)	Context (manual) — butuh endpoint/instance/merchant/pasangan
+FusionAuth / Descope API Key (context)	High	TIDAK ADA (manual)	Context (manual) — butuh endpoint/instance/merchant/pasangan
+Ghost Admin API Key (id:secret)	High	TIDAK ADA (manual)	Context (manual) — butuh endpoint/instance/merchant/pasangan
+GitHub App Refresh Token (ghr_)	High	TIDAK ADA (manual)	GitHub — refresh token butuh client id/secret; client secret butuh app
+GitHub App Server-to-Server Token (ghs_)	High	ADA	GitHub (GET https://api.github.com/user)
+GitHub App User-to-Server Token (ghu_)	High	ADA	GitHub (GET https://api.github.com/user)
+GitLab Agent Token (glagent-)	High	TIDAK ADA (manual)	GitLab — butuh konteks; glptt jangan ditrigger
+GitLab CI/CD Job Token	High	TIDAK ADA (manual)	GitLab — butuh konteks; glptt jangan ditrigger
+GitLab Deploy Token	High	TIDAK ADA (manual)	GitLab — butuh konteks; glptt jangan ditrigger
+GitLab OAuth App Secret (gloas-)	High	TIDAK ADA (manual)	GitLab — butuh konteks; glptt jangan ditrigger
+GitLab Runner Authentication Token (glrt-)	High	ADA	GitLab Runner (POST https://gitlab.com/api/v4/runners/verify)
+GitLab Runner Registration Token	High	TIDAK ADA (manual)	GitLab — butuh konteks; glptt jangan ditrigger
+Gitea / Forgejo Access Token (context)	High	TIDAK ADA (manual)	Context (manual) — butuh endpoint/instance/merchant/pasangan
+Google API Key	High	ADA	Google API Key (GET https://maps.googleapis.com/maps/api/geocode/json)
+Google Chat Webhook	High	TIDAK ADA (manual)	Webhook — jangan trigger — format/manual saja
+Google OAuth Refresh Token (1//0...)	High	TIDAK ADA (manual)	OAuth (manual) — butuh client id/secret atau app context
+Grafana API Key	High	TIDAK ADA (manual)	Grafana — butuh URL/region stack
+Grafana Cloud Access Policy Token (glc_)	High	TIDAK ADA (manual)	Grafana — butuh URL/region stack
+Groq API Key (gsk_)	High	ADA	Groq (GET https://api.groq.com/openai/v1/models)
+HTML comment credentials (user:pass)	High	TIDAK ADA (manual)	Generic credentials — butuh target/login endpoint — generik
+Hardcoded password input value	High	TIDAK ADA (manual)	Generic credentials — butuh target/login endpoint — generik
+Hardcoded password input value (value before type)	High	TIDAK ADA (manual)	Generic credentials — butuh target/login endpoint — generik
+Heroku API Key	High	ADA	Heroku (GET https://api.heroku.com/account)
+Hetzner Cloud API Token (64, context)	High	ADA	Hetzner (GET https://api.hetzner.cloud/v1/servers)
+HubSpot API Key (hapikey)	High	ADA	HubSpot Legacy (GET https://api.hubapi.com/contacts/v1/lists/all/contacts/all)
+HubSpot Private App Token	High	ADA	HubSpot (GET https://api.hubapi.com/crm/v3/objects/contacts)
+Hugging Face Access Token	High	ADA	Hugging Face (GET https://huggingface.co/api/whoami-v2)
+Hugging Face Org Token (api_org_)	High	ADA	Hugging Face (GET https://huggingface.co/api/whoami-v2)
+IFTTT Webhook Key	High	TIDAK ADA (manual)	Webhook — jangan trigger — format/manual saja
+Infura Project ID / Secret	High	ADA	Infura (POST https://mainnet.infura.io/v3/{KEY})
+Instagram Graph API Token (EAAJj...)	High	ADA	Meta Graph (GET https://graph.facebook.com/v22.0/me)
+Intercom Access Token	High	ADA	Intercom (GET https://api.intercom.io/me)
+Iterable API Key	High	ADA	Iterable (GET https://api.iterable.com/api/lists)
+JS/line comment credentials (user:pass)	High	TIDAK ADA (manual)	Generic credentials — butuh target/login endpoint — generik
+Jenkins API Token (context)	High	TIDAK ADA (manual)	Context (manual) — butuh endpoint/instance/merchant/pasangan
+Jina AI API Key (jina_)	High	ADA	Jina (GET https://api.jina.ai/v1/models)
+JumpCloud API Key	High	ADA	JumpCloud (GET https://console.jumpcloud.com/api/systemusers)
+Kafka SASL JAAS password	High	TIDAK ADA (manual)	Database/Broker URI — koneksi ke host target = manual (tidak dilakukan batch)
+Keen.io API Key	High	TIDAK ADA (manual)	Context (manual) — butuh endpoint/instance/merchant/pasangan
+Keygen API Token	High	TIDAK ADA (manual)	Context (manual) — butuh endpoint/instance/merchant/pasangan
+Kinde / Stytch Client Secret (context)	High	TIDAK ADA (manual)	Context (manual) — butuh domain/endpoint + pasangan (project id, instance URL, subscribe key)
+Klarna API Credentials (context)	High	TIDAK ADA (manual)	Payment (context) — butuh merchant/endpoint/pasangan
+Klaviyo Private Key (context)	High	ADA	Klaviyo (GET https://a.klaviyo.com/api/accounts/)
+Kraken API Key (context)	High	TIDAK ADA (manual)	Crypto Exchange — butuh secret + signature
+LangSmith API Key (lsv2_)	High	ADA	LangSmith (GET https://api.smith.langchain.com/api/v1/sessions)
+Langfuse Secret Key	High	TIDAK ADA (manual)	Context (manual) — butuh endpoint/instance/merchant/pasangan
+LaunchDarkly SDK/Mobile/API Key (sdk-/mob-/api-)	High	TIDAK ADA (manual)	LaunchDarkly — SDK/mobile key publik; API token butuh endpoint
+Linear API Key	High	ADA	Linear (POST https://api.linear.app/graphql)
+Linode Personal Access Token (context)	High	ADA	Linode (GET https://api.linode.com/v4/account)
+LlamaCloud / LlamaIndex Key (llx-)	High	ADA (format)	LlamaCloud
+Mailchimp API Key	High	ADA	Mailchimp (GET https://us1.api.mailchimp.com/3.0/)
+MailerSend API Token (mlsn.)	High	ADA	MailerSend (GET https://api.mailersend.com/v1/domains)
+Mailgun Private API Key	High	ADA	Mailgun (GET https://api.mailgun.net/v3/domains)
+Mailjet API Key/Secret (context)	High	TIDAK ADA (manual)	Email API — butuh pasangan/konteks
+Meilisearch Master Key (context)	High	TIDAK ADA (manual)	Context (manual) — butuh endpoint/instance/merchant/pasangan
+MessageBird Access Key (live_/test_, context)	High	ADA	MessageBird (GET https://rest.messagebird.com/balance)
+Messaging URI with credentials (AMQP/NATS/MQTT/Kafka)	High	TIDAK ADA (manual)	Database/Broker URI — koneksi ke host target = manual (tidak dilakukan batch)
+Microsoft Teams Webhook	High	TIDAK ADA (manual)	Webhook — jangan trigger — format/manual saja
+MinIO Access Key (context)	High	TIDAK ADA (manual)	Context (manual) — butuh domain/endpoint + pasangan (project id, instance URL, subscribe key)
+Monday.com API Token (context)	High	ADA	Monday.com (POST https://api.monday.com/v2)
+Moralis Web3 API Key (context)	High	ADA	Moralis (GET https://deep-index.moralis.io/api/v2/0xd8dA6BF26964aF9D7eEd9e03E5415D9dA6a1d20b/balance)
+Mux Token ID (context)	High	ADA (format)	Mux
+Mux Token Secret (context)	High	ADA (format)	Mux
+NPM Access Token	High	ADA	NPM (GET https://registry.npmjs.org/-/npm/v1/user)
+NPM Auth Token (_authToken)	High	ADA	NPM (GET https://registry.npmjs.org/-/npm/v1/user)
+NVIDIA NIM API Key (nvapi-)	High	ADA	NVIDIA NIM (GET https://integrate.api.nvidia.com/v1/models)
+Neon API Key (context)	High	ADA	Neon (GET https://console.neon.tech/api/v2/users/me)
+Netlify Access Token (context)	High	ADA	Netlify (GET https://api.netlify.com/api/v1/user)
+Netlify Personal Access Token (nfp_)	High	ADA	Netlify (GET https://api.netlify.com/api/v1/user)
+New Relic Ingest / Insert Key (context)	High	ADA (format)	New Relic Insert
+New Relic Insert Key (NRII-)	High	ADA (format)	New Relic Insert
+New Relic License Key (context)	High	ADA (format)	New Relic Insert
+New Relic User API Key (NRAK-)	High	ADA	New Relic (POST https://api.newrelic.com/v2/users.json)
+Notion Integration Token	High	ADA	Notion (GET https://api.notion.com/v1/users/me)
+Notion Internal Integration Token (ntn_)	High	ADA	Notion (GET https://api.notion.com/v1/users/me)
+NuGet API Key (oy2)	High	ADA (format)	NuGet
+OVH API Key (context)	High	TIDAK ADA (manual)	Cloud (manual) — butuh secret/pasangan atau signature
+OneSignal REST API Key (context)	High	ADA	OneSignal (GET https://api.onesignal.com/apps)
+OpenRouter API Key (sk-or-v1-)	High	ADA	OpenRouter (GET https://openrouter.ai/api/v1/key)
+OpsGenie API Key	High	ADA	OpsGenie (GET https://api.opsgenie.com/v2/account)
+Oracle JDBC Thin URL	High	TIDAK ADA (manual)	Database/Broker URI — koneksi ke host target = manual (tidak dilakukan batch)
+Ory API Key (ory_pat_/ory_apikey_/ory_wak_)	High	TIDAK ADA (manual)	Ory — butuh project slug/endpoint
+Paddle API Key (context)	High	ADA (format)	Paddle
+PagerDuty API Token	High	ADA	PagerDuty (GET https://api.pagerduty.com/users)
+PayPal OAuth Access Token (A21AA)	High	ADA	PayPal (GET https://api-m.paypal.com/v1/identity/oauth2/userinfo)
+PayU Merchant Key/Salt (context)	High	TIDAK ADA (manual)	Payment (context) — butuh merchant/endpoint/pasangan
+Paystack Secret Key (context)	High	ADA	Paystack (GET https://api.paystack.co/balance)
+Perplexity API Key (pplx-)	High	ADA (format)	Perplexity
+Pinecone API Key (pcsk_)	High	ADA	Pinecone (GET https://api.pinecone.io/indexes)
+Plaid Access Token	High	ADA (format)	Plaid
+Plaid Secret (context)	High	TIDAK ADA (manual)	Plaid — butuh client id + access token
+PlanetScale OAuth Token (pscale_oauth_)	High	TIDAK ADA (manual)	PlanetScale — butuh org/token id atau host DB
+PostHog Personal API Key (phx_)	High	ADA	PostHog (GET https://us.posthog.com/api/users/@me/)
+Postman API Key (PMAK-)	High	ADA	Postman (GET https://api.getpostman.com/me)
+Postmark Server Token (context)	High	ADA	Postmark (GET https://api.postmarkapp.com/server)
+Prefect API Key (pnu_)	High	ADA	Prefect (GET https://api.prefect.cloud/api/me)
+Pusher Key/Secret (context)	High	TIDAK ADA (manual)	Realtime/Voice — butuh app id/endpoint
+PyPI Upload Token (pypi-)	High	ADA (format)	PyPI
+Qdrant API Key (context)	High	TIDAK ADA (manual)	Context (manual) — butuh endpoint/instance/merchant/pasangan
+QuickNode / Helius RPC Key (context)	High	TIDAK ADA (manual)	Context (manual) — butuh endpoint/instance/merchant/pasangan
+Railway API Token (context)	High	ADA	Railway (POST https://backboard.railway.app/graphql/v2)
+Render API Key (rnd_)	High	ADA	Render (GET https://api.render.com/v1/owners)
+Replicate API Token	High	ADA	Replicate (GET https://api.replicate.com/v1/account)
+Resend API Key (re_)	High	ADA	Resend (GET https://api.resend.com/domains)
+RubyGems API Key (rubygems_)	High	ADA	RubyGems (GET https://rubygems.org/api/v1/profile.json)
+RunPod API Key (rpa_)	High	ADA	RunPod (POST https://api.runpod.io/graphql)
+Sanity API Token (context)	High	ADA	Sanity (GET https://api.sanity.io/v1/projects)
+Scaleway Access Key (SCW)	High	TIDAK ADA (manual)	Cloud (manual) — butuh secret/pasangan atau signature
+Scaleway Secret Key (context)	High	TIDAK ADA (manual)	Cloud (manual) — butuh secret/pasangan atau signature
+Segment Write Key (context)	High	TIDAK PERLU	publik/identifier/generik
+SendGrid API Key	High	ADA	SendGrid (GET https://api.sendgrid.com/v3/user/profile)
+Sentry Auth Token (sntrys_/sntryu_)	High	ADA	Sentry (GET https://sentry.io/api/0/projects/)
+ServiceNow Credentials (context)	High	TIDAK ADA (manual)	Context (manual) — butuh endpoint/instance/merchant/pasangan
+Shippo API Key	High	ADA	Shippo (GET https://api.goshippo.com/carrier_accounts/)
+Shodan API Key	High	ADA	Shodan (GET https://api.shodan.io/api-info)
+Shopify Custom App Token	High	TIDAK ADA (manual)	Shopify — butuh store domain / signature
+Shopify Partner API Token	High	TIDAK ADA (manual)	Shopify — butuh store domain / signature
+Shopify Shared Secret	High	TIDAK ADA (manual)	Shopify — butuh store domain / signature
+Slack App Token (xoxa-)	High	TIDAK ADA (manual)	Slack — webhook jangan ditrigger; xapp butuh method khusus
+Slack OAuth v2 Token (xoxe-)	High	ADA	Slack (POST https://slack.com/api/auth.test)
+Slack Signing Secret (context)	High	TIDAK ADA (manual)	Slack — webhook jangan ditrigger; xapp butuh method khusus
+Slack Webhook URL	High	TIDAK ADA (manual)	Slack — webhook jangan ditrigger; xapp butuh method khusus
+Slack Workflow / Trigger Webhook	High	TIDAK ADA (manual)	Slack — webhook jangan ditrigger; xapp butuh method khusus
+Snyk API Token (context)	High	ADA	Snyk (GET https://api.snyk.io/rest/self)
+SonarCloud Token	High	ADA	SonarQube (GET https://sonarcloud.io/api/authentication/validate)
+SonarQube Project Analysis Token	High	ADA	SonarQube (GET https://sonarcloud.io/api/authentication/validate)
+SonarQube User Token	High	ADA	SonarQube (GET https://sonarcloud.io/api/authentication/validate)
+SparkPost API Key (context)	High	TIDAK ADA (manual)	Email API — butuh pasangan/konteks
+Splunk HEC Token (context)	High	TIDAK ADA (manual)	Observability — butuh environment/base URL
+Square OAuth Client Secret (sq0csp-)	High	ADA (format)	Square OAuth
+Stability AI Key (context)	High	ADA	Stability AI (GET https://api.stability.ai/v1/user/account)
+Statsig Server Secret (context)	High	ADA	Statsig (GET https://statsigapi.net/console/v1/me)
+Strapi / Prismic API Token (context)	High	TIDAK ADA (manual)	Context (manual) — butuh endpoint/instance/merchant/pasangan
+Stripe Restricted Key	High	ADA	Stripe (GET https://api.stripe.com/v1/account)
+Stripe Webhook Secret	High	TIDAK ADA (manual)	Stripe — verifikasi signature, bukan HTTP call
+Tailscale Auth/API Key (tskey-)	High	ADA	Tailscale (GET https://api.tailscale.com/api/v2/tailnet/-/devices)
+Telegram Bot API Token	High	ADA	Telegram (GET https://api.telegram.org/bot{KEY}/getMe)
+Telnyx API Key (context)	High	ADA	Telnyx (GET https://api.telnyx.com/v2/whoami)
+Tencent Cloud SecretId (AKID)	High	TIDAK ADA (manual)	Cloud (manual) — butuh secret/pasangan atau signature
+Together AI Key (context)	High	ADA	Together AI (GET https://api.together.xyz/v1/models)
+Travis CI API Token	High	ADA	Travis CI (GET https://api.travis-ci.com/user)
+Turso Database Token (context)	High	TIDAK ADA (manual)	Context (manual) — butuh endpoint/instance/merchant/pasangan
+Twitch Client Secret	High	TIDAK ADA (manual)	OAuth (manual) — butuh client id/secret atau app context
+Twitch OAuth Token	High	ADA	Twitch (GET https://id.twitch.tv/oauth2/validate)
+Twitter/X API Secret	High	TIDAK ADA (manual)	Twitter/X — butuh API key pasangan
+Twitter/X Bearer Token	High	ADA	Twitter/X (GET https://api.x.com/2/users/by/username/twitter)
+Typeform Personal Token (tfp_)	High	ADA	Typeform (GET https://api.typeform.com/me)
+URI with embedded credentials	High	TIDAK ADA (manual)	Database/Broker URI — koneksi ke host target = manual (tidak dilakukan batch)
+Upstash REST Token (context)	High	TIDAK ADA (manual)	Context (manual) — butuh endpoint/instance/merchant/pasangan
+Username + Password pair assignment	High	TIDAK ADA (manual)	Generic credentials — butuh target/login endpoint — generik
+VS App Center / AppCenter API Token	High	ADA	App Center (GET https://api.appcenter.ms/v0.1/user)
+Vault Batch Token (hvb.)	High	TIDAK ADA (manual)	Vault — butuh VAULT_ADDR
+Vault Recovery Token (hvr.)	High	TIDAK ADA (manual)	Vault — butuh VAULT_ADDR
+Vercel Access Token	High	ADA	Vercel (GET https://api.vercel.com/v2/user)
+Vercel Access Token (vcp_)	High	ADA	Vercel (GET https://api.vercel.com/v2/user)
+Vercel Blob Read-Write Token	High	TIDAK ADA (manual)	Context (manual) — butuh endpoint/instance/merchant/pasangan
+Vonage/Nexmo API Secret (context)	High	TIDAK ADA (manual)	Realtime/Voice — butuh app id/endpoint
+Voyage AI API Key (pa-)	High	ADA	Voyage AI (GET https://api.voyageai.com/v1/models)
+Vultr API Key (context)	High	ADA	Vultr (GET https://api.vultr.com/v2/account)
+Wasabi Access Key (context)	High	TIDAK ADA (manual)	Cloud (manual) — butuh secret/pasangan atau signature
+Weaviate API Key (context)	High	TIDAK ADA (manual)	Context (manual) — butuh endpoint/instance/merchant/pasangan
+Webflow API Token (context)	High	ADA	Webflow (GET https://api.webflow.com/v2/token/authorized_by)
+WhatsApp Cloud API Token (EAAG)	High	ADA	Meta Graph (GET https://graph.facebook.com/v22.0/me)
+Wompi Integrity/Events Secret	High	TIDAK ADA (manual)	Context (manual) — butuh endpoint/instance/merchant/pasangan
+WooCommerce API Key (ck_/cs_)	High	TIDAK ADA (manual)	WooCommerce — butuh store URL
+WorkOS Secret Key (sk_test/sk_prod/sk_live)	High	ADA (format)	WorkOS
+Xata API Key (xau_)	High	ADA	Xata (GET https://api.xata.io/workspaces)
+Yandex API Key (AQVN)	High	TIDAK ADA (manual)	Context (manual) — butuh endpoint/instance/merchant/pasangan
+Zendesk API Token	High	TIDAK ADA (manual)	Zendesk — butuh subdomain + email
+Zoom Client/SDK Secret (context)	High	TIDAK ADA (manual)	OAuth (manual) — butuh client id/secret atau app context
+crates.io API Token (cio)	High	ADA	crates.io (GET https://crates.io/api/v1/tokens)
+n8n Personal API Key (n8n_api_)	High	TIDAK ADA (manual)	Context (manual) — butuh endpoint/instance/merchant/pasangan
+npm legacy _auth (base64 user:pass)	High	ADA	NPM legacy (GET https://registry.npmjs.org/-/whoami)
+xAI API Key (xai-)	High	ADA	xAI (GET https://api.x.ai/v1/api-key)
+AWS AppSync API Key (da2-)	Medium	ADA (format)	AWS AppSync
+AWS Cognito User Pool ID (context)	Medium	TIDAK PERLU	publik/identifier/generik
+Adafruit IO Key (aio_)	Medium	ADA (format)	Adafruit IO
+Airtable API Key (legacy)	Medium	TIDAK ADA (manual)	Context (manual) — butuh endpoint/pasangan; Airtable legacy sudah mati
+Alchemy API Key (context)	Medium	ADA	Alchemy (POST https://eth-mainnet.g.alchemy.com/v2/{KEY})
+Algolia Search-Only API Key	Medium	TIDAK PERLU	publik/identifier/generik
+Apify API Token (apify_api_)	Medium	ADA	Apify (GET https://api.apify.com/v2/users/me)
+Axiom.co Dataset Token (xaat-)	Medium	ADA	Axiom (GET https://api.axiom.co/v1/datasets)
+Azure APIM Subscription Key (context)	Medium	TIDAK ADA (manual)	Azure — butuh tenant/account/endpoint; webhook jangan ditrigger
+Bearer Token in code	Medium	TIDAK PERLU	publik/identifier/generik
+Better Stack / Logtail Source Token (context)	Medium	ADA	Better Stack (GET https://telemetry.betterstack.com/api/v1/sources)
+Bing Maps API Key	Medium	ADA (format)	Bing Maps
+Bit.ly Access Token	Medium	ADA	Bitly (GET https://api-ssl.bitly.com/v4/user)
+Braze REST API Key (context)	Medium	TIDAK ADA (manual)	Context (manual) — butuh endpoint/pasangan; Airtable legacy sudah mati
+BrowserStack Access Key	Medium	TIDAK ADA (manual)	BrowserStack — butuh username
+Bugsnag API Key (context)	Medium	ADA	Bugsnag (GET https://api.bugsnag.com/user/organizations)
+ButterCMS API Key	Medium	ADA	ButterCMS (GET https://api.buttercms.com/v2/posts/)
+Calendly API Key	Medium	ADA	Calendly (GET https://api.calendly.com/users/me)
+Chroma / vector DB token (context)	Medium	TIDAK ADA (manual)	Context (manual) — butuh endpoint/pasangan; Airtable legacy sudah mati
+Clerk Publishable Key (pk_live_/pk_test_)	Medium	TIDAK PERLU	publik/identifier/generik
+Clerk Secret Key (sk_test_)	Medium	ADA	Clerk (GET https://api.clerk.com/v1/users)
+Codecov Upload Token (context)	Medium	ADA (format)	Codecov/Cypress
+Cohere API Key	Medium	ADA	Cohere (POST https://api.cohere.com/v1/check-api-key)
+Cypress Record Key	Medium	ADA (format)	Codecov/Cypress
+DeepSeek / Kimi / OpenAI-compat key (sk- context)	Medium	ADA	DeepSeek (GET https://api.deepseek.com/v1/models)
+DefectDojo / Codecov Token (context)	Medium	TIDAK ADA (manual)	Context (manual) — butuh endpoint/pasangan; Airtable legacy sudah mati
+Delighted API Key	Medium	ADA	Delighted (GET https://api.delighted.com/v1/people.json)
+Deno Deploy Token (context)	Medium	ADA	Deno Deploy (GET https://api.deno.com/v1/projects)
+Elastic Email / Customer.io Key (context)	Medium	TIDAK ADA (manual)	Context (manual) — butuh endpoint/pasangan; Airtable legacy sudah mati
+Etherscan-family Explorer Key (context)	Medium	ADA	Etherscan (GET https://api.etherscan.io/api)
+Firebase API Key / Config	Medium	ADA	Google API Key (GET https://maps.googleapis.com/maps/api/geocode/json)
+Firecrawl API Key (fc-)	Medium	ADA	Firecrawl (GET https://api.firecrawl.dev/v1/team/credit-usage)
+GitLab Pipeline Trigger Token (glptt-)	Medium	TIDAK ADA (manual)	GitLab — butuh konteks; glptt jangan ditrigger
+Google Cloud Service Account (type field)	Medium	ADA (format)	GCP SA
+Grafana API Key (legacy basic auth context)	Medium	TIDAK ADA (manual)	Grafana — butuh URL/region stack
+Hasura Admin Secret (context)	Medium	TIDAK ADA (manual)	Hasura — butuh endpoint GraphQL
+Heroku API Key (UUID, context)	Medium	ADA	Heroku (GET https://api.heroku.com/account)
+Honeybadger API Key (hbp_)	Medium	ADA	Honeybadger (GET https://api.honeybadger.io/v1/projects)
+Honeycomb API Key (context)	Medium	ADA	Honeycomb (GET https://api.honeycomb.io/1/auth)
+Imgix Signing Key (context)	Medium	ADA (format)	Imgix
+Infura Project Key (context)	Medium	ADA	Infura (POST https://mainnet.infura.io/v3/{KEY})
+JSON Web Token (JWT)	Medium	ADA (format)	JWT
+Kaggle Credential (username+key json)	Medium	TIDAK ADA (manual)	Kaggle — butuh username+key pasangan
+LinkedIn Client ID/Secret	Medium	TIDAK ADA (manual)	Context (manual) — butuh endpoint/pasangan; Airtable legacy sudah mati
+Lokalise API Key	Medium	ADA	Lokalise (GET https://api.lokalise.com/api2/projects/)
+Loqate API Key	Medium	ADA (format)	Loqate
+Make / Integromat Webhook (scenario trigger)	Medium	TIDAK ADA (manual)	Webhook — jangan trigger — format/manual saja
+Mapbox Public Token	Medium	TIDAK PERLU	publik/identifier/generik
+Mapbox Temporary Token	Medium	TIDAK PERLU	publik/identifier/generik
+Mercado Pago Credential (APP_USR-)	Medium	ADA	Mercado Pago (GET https://api.mercadopago.com/users/me)
+Mistral API Key (context)	Medium	ADA	Mistral (GET https://api.mistral.ai/v1/models)
+Mixpanel Secret (context)	Medium	TIDAK ADA (manual)	Analytics — butuh api key/project pasangan
+Modal API Key (context)	Medium	ADA (format)	Modal
+New Relic Insights Query Key (NRIQ)	Medium	ADA	New Relic NRIQ (GET https://insights-api.newrelic.com/v1/accounts/1/query)
+NewsAPI Key (context)	Medium	ADA	NewsAPI (GET https://newsapi.org/v2/top-headlines)
+OpenWeatherMap appid	Medium	ADA	OpenWeatherMap (GET https://api.openweathermap.org/data/2.5/weather)
+Password assignment (quoted or bare)	Medium	TIDAK ADA (manual)	Generic credentials — butuh target/login endpoint — generik
+Password assignment bare (env/config)	Medium	TIDAK ADA (manual)	Generic credentials — butuh target/login endpoint — generik
+PayPal Client ID/Secret (context)	Medium	TIDAK ADA (manual)	PayPal — butuh pasangan client id/secret
+Pendo Integration Key	Medium	ADA	Pendo (GET https://app.pendo.io/api/v1/feature)
+Pipedrive API Token (context)	Medium	ADA	Pipedrive (GET https://api.pipedrive.com/v1/users/me)
+PivotalTracker API Token	Medium	ADA	PivotalTracker (GET https://www.pivotaltracker.com/services/v5/me)
+PostHog Project API Key (phc_)	Medium	TIDAK PERLU	publik/identifier/generik
+PubNub Subscribe Key	Medium	TIDAK PERLU	publik/identifier/generik
+Razorpay Test Key	Medium	TIDAK ADA (manual)	Razorpay — key id butuh key secret pasangan
+Rollbar Access Token (context)	Medium	ADA	Rollbar (GET https://api.rollbar.com/api/1/projects)
+SauceLabs Access Key	Medium	TIDAK ADA (manual)	SauceLabs — butuh username
+SerpAPI Key (context)	Medium	ADA	SerpAPI (GET https://serpapi.com/account.json)
+Speechmatics / LogRocket Key (context)	Medium	TIDAK ADA (manual)	Context (manual) — butuh endpoint/pasangan; Airtable legacy sudah mati
+Split.io / Flagsmith / Unleash Key (context)	Medium	TIDAK ADA (manual)	Context (manual) — butuh endpoint/pasangan; Airtable legacy sudah mati
+Spotify Client ID/Secret (context)	Medium	TIDAK ADA (manual)	Context (manual) — butuh endpoint/pasangan; Airtable legacy sudah mati
+Square Sandbox Token	Medium	ADA	Square (GET https://connect.squareup.com/v2/locations)
+Stripe Live Publishable Key	Medium	TIDAK PERLU	publik/identifier/generik
+Stripe Test Publishable/Restricted Key	Medium	TIDAK PERLU	publik/identifier/generik
+Stripe Test Secret Key	Medium	ADA	Stripe (GET https://api.stripe.com/v1/account)
+Stytch Test Secret (secret-test-)	Medium	TIDAK ADA (manual)	Stytch — butuh project id
+Supabase Publishable Key (sb_publishable_)	Medium	TIDAK PERLU	publik/identifier/generik
+Tavily API Key (tvly-)	Medium	ADA (format)	Tavily
+Tinybird API Token (context)	Medium	ADA	Tinybird (GET https://api.tinybird.co/v0/datasources)
+Trello Key/Token (context)	Medium	TIDAK ADA (manual)	Trello — butuh key + token pasangan
+Turso Database URL (libsql://)	Medium	ADA (format)	Turso
+Twilio API Key SID	Medium	TIDAK PERLU	publik/identifier/generik
+Typesense API Key (context)	Medium	TIDAK ADA (manual)	Context (manual) — butuh endpoint/pasangan; Airtable legacy sudah mati
+UptimeRobot API Key (context)	Medium	ADA	UptimeRobot (POST https://api.uptimerobot.com/v2/getAccountDetails)
+WPEngine API Key	Medium	TIDAK ADA (manual)	Context (manual) — butuh endpoint/pasangan; Airtable legacy sudah mati
+WakaTime API Key	Medium	ADA	WakaTime (GET https://wakatime.com/api/v1/users/current)
+Weglot API Key	Medium	ADA (format)	Weglot
+Weglot API Key (context)	Medium	ADA (format)	Weglot
+Weights & Biases API Key (context)	Medium	TIDAK ADA (manual)	Context (manual) — butuh endpoint/pasangan; Airtable legacy sudah mati
+Zapier Webhook URL	Medium	TIDAK ADA (manual)	Webhook — jangan trigger — format/manual saja
+Zoho OAuth Token (1000.xxx)	Medium	ADA (format)	Zoho
+AWS S3 Bucket URL	Low	TIDAK PERLU	publik/identifier/generik
+Algolia Application ID	Low	TIDAK PERLU	publik/identifier/generik
+Amplitude API Key	Low	TIDAK PERLU	publik/identifier/generik
+Auth0 Domain	Low	TIDAK PERLU	publik/identifier/generik
+Cloudflare R2 S3 URL (r2.cloudflarestorage.com)	Low	TIDAK PERLU	publik/identifier/generik
+Cloudflare Turnstile Site Key (0x4AAAA)	Low	TIDAK PERLU	publik/identifier/generik
+Contentful Space ID	Low	TIDAK PERLU	publik/identifier/generik
+Exa AI API Key (context)	Low	ADA (format)	Exa
+Firebase Realtime Database URL	Low	TIDAK PERLU	publik/identifier/generik
+GCP Service Account Email	Low	TIDAK PERLU	publik/identifier/generik
+Generic API Key in code	Low	TIDAK PERLU	publik/identifier/generik
+Generic Secret / Password in code	Low	TIDAK PERLU	publik/identifier/generik
+GitLab Feed Token (glfeed-)	Low	TIDAK ADA (manual)	GitLab — butuh konteks; glptt jangan ditrigger
+Google OAuth Client ID	Low	TIDAK PERLU	publik/identifier/generik
+Google reCAPTCHA Site Key	Low	TIDAK PERLU	publik/identifier/generik
+HERE Maps API Key (context)	Low	ADA (format)	HERE
+Healthchecks.io Ping URL (token)	Low	TIDAK PERLU	publik/identifier/generik
+Ipstack API Key	Low	ADA	Ipstack (GET https://api.ipstack.com/check)
+Jotform API Key (context)	Low	ADA	Jotform (GET https://api.jotform.com/user)
+Mailgun Public API Key	Low	TIDAK PERLU	publik/identifier/generik
+NTLM / NTLMv2 Hash (context)	Low	TIDAK PERLU	publik/identifier/generik
+OAuth Client ID (UUID)	Low	TIDAK PERLU	publik/identifier/generik
+Okta Domain	Low	TIDAK PERLU	publik/identifier/generik
+OpenAI Organization / Project ID	Low	TIDAK PERLU	publik/identifier/generik
+OpenCage Geocoder Key (context)	Low	ADA	OpenCage (GET https://api.opencagedata.com/geocode/v1/json)
+Oracle Cloud ID (ocid1)	Low	TIDAK PERLU	publik/identifier/generik
+Password assignment (pass/pwd)	Low	TIDAK ADA (manual)	Generic credentials — butuh target/login endpoint — generik
+PostgreSQL .pgpass entry	Low	TIDAK ADA (manual)	Generic credentials — butuh target/login endpoint — generik
+PubNub Publish Key	Low	TIDAK PERLU	publik/identifier/generik
+Pushover Key (context)	Low	ADA	Pushover (POST https://api.pushover.net/1/users/validate.json)
+Sentry DSN	Low	TIDAK PERLU	publik/identifier/generik
+Serper.dev API Key (context)	Low	ADA (format)	Serper
+Shopify Storefront Access Token (context, public)	Low	TIDAK PERLU	publik/identifier/generik
+Square Application ID (sq0idp-)	Low	TIDAK PERLU	publik/identifier/generik
+Supabase Anon/Public Key (context)	Low	TIDAK PERLU	publik/identifier/generik
+Twilio Account SID	Low	TIDAK PERLU	publik/identifier/generik
+Twilio App SID	Low	TIDAK PERLU	publik/identifier/generik
+bcrypt Password Hash	Low	TIDAK PERLU	publik/identifier/generik
+Culqi Public Key (context, public)	Info	TIDAK PERLU	publik/identifier/generik
+Flutterwave Public Key (FLWPUBK...)	Info	TIDAK PERLU	publik/identifier/generik
+Langfuse Public Key (public)	Info	TIDAK PERLU	publik/identifier/generik
+Midtrans Client Key (public)	Info	TIDAK PERLU	publik/identifier/generik
+Omise Public Key (public)	Info	TIDAK PERLU	publik/identifier/generik
+Pagar.me Public Key (context, public)	Info	TIDAK PERLU	publik/identifier/generik
+PayMongo Public Key (context, public)	Info	TIDAK PERLU	publik/identifier/generik
+Paystack Public Key (context, public)	Info	TIDAK PERLU	publik/identifier/generik
+Toss Payments Client Key (public)	Info	TIDAK PERLU	publik/identifier/generik
+Wompi Public Key (public)	Info	TIDAK PERLU	publik/identifier/generik

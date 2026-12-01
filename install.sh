@@ -1,87 +1,225 @@
 #!/usr/bin/env bash
-# ─────────────────────────────────────────────────────────────
-#  secretverify installer v1.1.0 — Linux / macOS / WSL / Git Bash
-#  Pasang ke folder PATH agar bisa dipanggil dari mana saja.
+# install.sh — pasang secretverify dari clone repo ini sebagai FILE BIASA
+# (bukan symlink) di $BINDIR (default /usr/local/bin).
 #
-#  Pakai:
-#    curl -fsSL https://raw.githubusercontent.com/alb-soul/Secretverify/main/install.sh | bash
-# ─────────────────────────────────────────────────────────────
+#   ./install.sh                 pasang ke /usr/local/bin
+#   BINDIR=~/.local/bin ./install.sh
+#   PREFIX=/opt/tools ./install.sh    → /opt/tools/bin
+#   ./install.sh --uninstall     hapus $BINDIR/secretverify saja
+#
+# Update: git pull && ./install.sh
+#
+# Script ini tidak men-download/clone apa pun dan tidak mengubah PATH/shell rc.
+# Idempoten: aman dijalankan berulang.
 set -euo pipefail
 
-INSTALLER_VERSION="1.1.0"
-SV_EXPECT_MIN_LINES=3400     # sanity: script utuh (validator ~4.1k baris)
+readonly NAME="secretverify"
+readonly MIN_BYTES=150000   # sanity: script utuh (±220 KB)
 
-REPO="alb-soul/Secretverify"
-BRANCH="${SV_BRANCH:-main}"
-# Cache-buster: CDN raw.github max-age=300 -> query unik memaksa fetch baru.
-RAW_URL="https://raw.githubusercontent.com/${REPO}/${BRANCH}/secretverify?nocache=$(date +%s)"
-API_URL="https://api.github.com/repos/${REPO}/contents/secretverify?ref=${BRANCH}&nocache=$(date +%s)"
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)"
+readonly SCRIPT_DIR
+readonly SRC="$SCRIPT_DIR/$NAME"
 
-info() { printf '\033[1;36m[i]\033[0m %s\n' "$*"; }
-ok()   { printf '\033[1;32m[✓]\033[0m %s\n' "$*"; }
-warn() { printf '\033[1;33m[!]\033[0m %s\n' "$*"; }
-fail() { printf '\033[1;31m[✗]\033[0m %s\n' "$*"; exit 1; }
-
-info "secretverify installer v${INSTALLER_VERSION}"
-
-# ── 0. Pre-checks
-command -v curl >/dev/null 2>&1 || fail "curl tidak ditemukan. Install: apt install curl"
-command -v python3 >/dev/null 2>&1 || warn "python3 tidak ada — validator MongoDB (#159) tidak akan jalan."
-
-# ── 1. Folder target (pilih yang writable)
-if [[ -w /usr/local/bin ]]; then
-    DEST="/usr/local/bin"
-elif [[ -w "$HOME/.local/bin" || -d "$HOME/.local/bin" ]]; then
-    DEST="$HOME/.local/bin"
-elif [[ -w /usr/bin ]]; then
-    DEST="/usr/bin"
+if [[ -n "${BINDIR:-}" ]]; then
+    BIN_DIR="$BINDIR"
+elif [[ -n "${PREFIX:-}" ]]; then
+    BIN_DIR="${PREFIX%/}/bin"
 else
-    DEST="$HOME/.local/bin"
+    BIN_DIR="/usr/local/bin"
 fi
-mkdir -p "$DEST"
+[[ "$BIN_DIR" == "/" ]] || BIN_DIR="${BIN_DIR%/}"
+readonly BIN_DIR
+readonly DEST="$BIN_DIR/$NAME"
 
-# ── 2. Download
-info "Downloading secretverify"
-info "  sumber : ${RAW_URL%%\?*} (CDN-bypassed)"
-tmp="$(mktemp)"
-tmp_api="$(mktemp)"
-trap 'rm -f "$tmp" "$tmp_api"' EXIT
+info() { printf '[*] %s\n' "$*"; }
+warn() { printf '[!] WARN: %s\n' "$*" >&2; }
+die() {
+    printf '[x] ERROR: %s\n' "$*" >&2
+    exit 1
+}
 
-fetch_ok=0
-if curl -fsSL "$RAW_URL" -o "$tmp"; then
-    bash -n "$tmp" 2>/dev/null && fetch_ok=1
-fi
-if (( ! fetch_ok )); then
-    warn "raw.githubusercontent gagal/stale — fallback ke api.github.com"
-    curl -fsSL -H "Accept: application/vnd.github.raw" "$API_URL" -o "$tmp_api"         || fail "Gagal download dari dua sumber. Cek koneksi internet."
-    mv "$tmp_api" "$tmp"
-fi
+usage() {
+    cat <<EOF
+Usage: ./install.sh [--uninstall] [-h|--help]
 
-# ── 3. Validasi sebelum pasang
-[[ -s "$tmp" ]] || fail "File hasil download kosong."
-bash -n "$tmp" || fail "File rusak (syntax error) — download korup?"
-lines=$(wc -l < "$tmp")
-(( lines >= SV_EXPECT_MIN_LINES )) || fail "File terlalu kecil (${lines} baris) — kemungkinan halaman error, bukan script."
+Pasang $NAME dari source di direktori script ini ke:
+  $DEST
 
-# ── 4. Pasang
-install -m 755 "$tmp" "$DEST/secretverify"
+Opsi:
+  --uninstall   hapus \$BINDIR/$NAME (hanya file itu; salinan lain tidak disentuh)
+  -h, --help    tampilkan bantuan ini
 
-# ── 5. Verifikasi pasca-install (non-interaktif: nomor di luar rentang)
-ver_out="$(bash "$DEST/secretverify" 99999 2>&1 || true)"
-if [[ "$ver_out" == *"rentang 1-"* ]]; then
-    ok "Verifikasi OK — script utuh (rentang menu terbaca)."
-else
-    warn "Verifikasi otomatis tidak konklusif. Coba manual: secretverify lalu ketik /cari"
-fi
+Variabel lingkungan:
+  BINDIR=<dir>  direktori tujuan (default /usr/local/bin)
+  PREFIX=<dir>  tujuan = <dir>/bin (diabaikan bila BINDIR diset)
 
-# ── 6. PATH notice
-case ":$PATH:" in
-    *":$DEST:"*) : ;;
-    *) warn "'$DEST' belum ada di PATH. Tambahkan ke ~/.bashrc:"
-       info "  echo 'export PATH=\"\$PATH:$DEST\"' >> ~/.bashrc && source ~/.bashrc" ;;
-esac
+sudo dipakai hanya bila direktori tujuan tidak bisa ditulis user saat ini.
+Tidak ada download, tidak mengubah PATH, tidak mengubah shell rc.
+EOF
+}
 
-ok "Terpasang: $DEST/secretverify"
-info "Jalankan : secretverify          (menu interaktif)"
-info "           secretverify 17        (one-shot: validasi Stripe)"
-info "Uninstall: rm $DEST/secretverify"
+# ─── sudo seperlunya ──────────────────────────────────────────────────────────
+
+SUDO=()
+
+run() {
+    if ((${#SUDO[@]})); then
+        "${SUDO[@]}" "$@"
+    else
+        "$@"
+    fi
+}
+
+nearest_existing_dir() {
+    local d="$1"
+    while [[ ! -d "$d" ]]; do
+        d="$(dirname -- "$d")"
+    done
+    printf '%s\n' "$d"
+}
+
+setup_privileges() {
+    if [[ "$(id -u)" -eq 0 ]]; then
+        return
+    fi
+    local probe
+    probe="$(nearest_existing_dir "$BIN_DIR")"
+    if [[ -w "$probe" ]]; then
+        return
+    fi
+    if ! command -v sudo >/dev/null 2>&1; then
+        die "$probe tidak bisa ditulis user $(id -un) dan sudo tidak tersedia. Jalankan sebagai root, atau pilih direktori lain: BINDIR=\$HOME/.local/bin ./install.sh"
+    fi
+    info "$probe butuh hak root → memakai sudo"
+    if ! sudo -v; then
+        die "sudo gagal (password salah / tidak ada terminal / bukan sudoer). Jalankan ulang di terminal interaktif, sebagai root, atau dengan BINDIR=\$HOME/.local/bin"
+    fi
+    SUDO=(sudo)
+}
+
+# ─── PATH ─────────────────────────────────────────────────────────────────────
+
+list_path_copies() {
+    local dir f ver seen=""
+    local IFS=':'
+    for dir in $PATH; do
+        [[ -n "$dir" ]] || dir="."
+        f="$dir/$NAME"
+        [[ -f "$f" && -x "$f" ]] || continue
+        case ":$seen:" in *":$f:"*) continue ;; esac
+        seen="$seen:$f"
+        ver="$("$f" --version 2>/dev/null | head -n1 || true)"
+        if [[ -L "$f" ]]; then
+            printf '      %s -> %s  (%s)\n' "$f" "$(readlink -f -- "$f" 2>/dev/null || readlink -- "$f")" "${ver:-versi tidak terbaca}"
+        else
+            printf '      %s  (%s)\n' "$f" "${ver:-versi tidak terbaca}"
+        fi
+    done
+}
+
+check_path_resolution() {
+    hash -r 2>/dev/null || true
+    local found
+    found="$(command -v "$NAME" 2>/dev/null || true)"
+    if [[ -z "$found" ]]; then
+        warn "$BIN_DIR tidak ada di PATH — '$NAME' belum bisa dipanggil tanpa path lengkap. Tambahkan $BIN_DIR ke PATH (script ini tidak mengubah shell rc)."
+        return
+    fi
+    if [[ "$found" -ef "$DEST" ]]; then
+        info "PATH OK: '$NAME' → $found"
+        local others
+        others="$(list_path_copies | grep -vF -- "      $found " || true)"
+        if [[ -n "$others" ]]; then
+            info "salinan lain di PATH (tertutup oleh $found, tidak terpakai):"
+            printf '%s\n' "$others"
+        fi
+        return
+    fi
+    warn "'$NAME' di PATH menunjuk ke $found, BUKAN $DEST — versi yang baru dipasang TIDAK akan terpakai."
+    warn "Semua salinan di PATH (urutan prioritas):"
+    list_path_copies >&2
+    warn "Hapus/ganti nama salinan yang mendahului $DEST (script ini tidak menghapusnya otomatis), lalu jalankan: hash -r"
+}
+
+# ─── aksi ─────────────────────────────────────────────────────────────────────
+
+do_uninstall() {
+    if [[ ! -e "$DEST" && ! -L "$DEST" ]]; then
+        info "$DEST tidak ada — tidak ada yang dihapus"
+    else
+        if [[ -d "$DEST" && ! -L "$DEST" ]]; then
+            die "$DEST adalah direktori — tidak disentuh"
+        fi
+        setup_privileges
+        run rm -f -- "$DEST"
+        info "dihapus: $DEST"
+    fi
+    hash -r 2>/dev/null || true
+    local left
+    left="$(list_path_copies)"
+    if [[ -n "$left" ]]; then
+        warn "masih ada salinan $NAME lain di PATH (tidak disentuh):"
+        printf '%s\n' "$left" >&2
+    fi
+}
+
+do_install() {
+    [[ -f "$SRC" ]] || die "source tidak ditemukan: $SRC — jalankan install.sh dari clone repo Secretverify"
+    [[ -d "$DEST" && ! -L "$DEST" ]] && die "$DEST adalah direktori — hapus/pindahkan dulu"
+
+    command -v bash >/dev/null 2>&1 || die "bash tidak ditemukan"
+    command -v curl >/dev/null 2>&1 || warn "curl tidak ditemukan — validator HTTP tidak akan jalan"
+    command -v python3 >/dev/null 2>&1 || warn "python3 tidak ditemukan — batch parser, MongoDB, dan Azure Storage HMAC tidak akan jalan"
+
+    local size
+    size="$(wc -c < "$SRC")"
+    (( size >= MIN_BYTES )) || die "file source terlalu kecil (${size} bytes) — clone rusak?"
+
+    bash -n "$SRC" || die "syntax error di $SRC — file rusak?"
+    local srcver
+    srcver="$(bash "$SRC" --version 2>&1)" || die "source tidak bisa dijalankan: $srcver"
+    info "source: $srcver ($size bytes)"
+
+    setup_privileges
+
+    run mkdir -p -- "$BIN_DIR"
+    if [[ -L "$DEST" ]]; then
+        info "$DEST berupa symlink → $(readlink -- "$DEST"); symlink dihapus (target-nya tidak disentuh)"
+        run rm -f -- "$DEST"
+    fi
+    run install -m 755 -- "$SRC" "$DEST"
+    info "terpasang: $DEST"
+
+    local got
+    if ! got="$("$DEST" --version 2>&1)"; then
+        die "verifikasi gagal: '$DEST --version' error: $got"
+    fi
+    info "verifikasi: $DEST --version → $got"
+    check_path_resolution
+}
+
+main() {
+    local action="install"
+    while (($#)); do
+        case "$1" in
+        --uninstall) action="uninstall" ;;
+        -h | --help)
+            usage
+            exit 0
+            ;;
+        *)
+            printf '[x] ERROR: opsi tidak dikenal: %s\n\n' "$1" >&2
+            usage >&2
+            exit 2
+            ;;
+        esac
+        shift
+    done
+    if [[ "$action" == "uninstall" ]]; then
+        do_uninstall
+    else
+        do_install
+    fi
+}
+
+main "$@"
